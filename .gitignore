@@ -25,3 +25,5 @@ data/processed/
 # Operating system
 .DS_Store
 Thumbs.db
+
+data/vector_db/
