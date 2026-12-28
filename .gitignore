@@ -13,10 +13,9 @@ __pycache__/
 # IDE
 .vscode/
 
-# Generated vector database
+# Generated databases and processing data
 chroma_db/
-
-# Generated processing data
+data/vector_db/
 data/processed/
 
 # Logs
@@ -25,7 +24,3 @@ data/processed/
 # Operating system
 .DS_Store
 Thumbs.db
-
-data/vector_db/
-
-data/vector_db/

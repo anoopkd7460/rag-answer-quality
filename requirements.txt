@@ -1,6 +1,7 @@
-google-genai
+﻿google-genai
 python-dotenv
 pymupdf
+tiktoken
 sentence-transformers
 chromadb
 streamlit
