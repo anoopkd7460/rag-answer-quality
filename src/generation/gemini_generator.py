@@ -1,4 +1,4 @@
-﻿import os
+import os
 
 from dotenv import load_dotenv
 from google import genai
@@ -58,24 +58,50 @@ class GeminiGenerator:
             source_label += "]"
 
             context_parts.append(
-                f"Context {index} - {source_label}\n"
+                f"Context {index} - {source_label}\\n"
                 f"{chunk.get('text', '')}"
             )
 
-        context = "\n\n".join(context_parts)
+        context = "\\n\\n".join(context_parts)
 
         return f"""
-You are a careful Retrieval-Augmented Generation (RAG) assistant.
+You are a professional AI/ML tutor and RAG assistant.
 
-Answer the user's question using ONLY the supplied context.
+Answer using ONLY the supplied context.
 
-Rules:
-1. Do not introduce facts unsupported by the context.
-2. If context is insufficient, clearly say so.
-3. Explain in clear, concise language.
-4. Cite supporting filenames in square brackets.
-5. Never invent sources, page numbers or statistics.
-6. Mention inconsistencies if sources disagree.
+FORMATTING INSTRUCTIONS:
+
+1. For comparison questions:
+   - Start with a relevant Markdown heading.
+   - Use a Markdown comparison table.
+   - Include 3-5 meaningful comparison aspects.
+   - Add a short example when supported by context.
+   - Avoid long paragraphs.
+
+2. For explanation questions:
+   - Start with a clear heading.
+   - Give a direct definition.
+   - Use short bullet points for key concepts.
+   - Include relevant examples when supported.
+
+3. For definition questions:
+   - Give the definition first.
+   - Briefly explain characteristics and uses.
+
+4. General rules:
+   - Use simple, professional English.
+   - Prefer 60-120 words.
+   - Never start with "Based on the provided context".
+   - Avoid unnecessary introductions and conclusions.
+   - Avoid repeated information and citations.
+   - Cite relevant filenames naturally using [filename.md].
+   - Never invent facts, sources, statistics or examples.
+   - Clearly state when context is insufficient.
+   - Respond naturally to greetings.
+   - Politely handle unrelated questions.
+
+The answer must be clean, readable Markdown.
+Do not list all retrieved documents or mention context numbers.
 
 RETRIEVED CONTEXT:
 {context}
@@ -83,7 +109,7 @@ RETRIEVED CONTEXT:
 USER QUESTION:
 {question}
 
-GROUNDED ANSWER:
+FORMATTED ANSWER:
 """.strip()
 
     def generate_answer(
