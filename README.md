@@ -340,7 +340,9 @@ https://aistudio.google.com/apikey
 Run:
 
 ``` bash
+python -m src.ingestion.ingestion_pipeline
 python scripts/build_vector_store.py
+python -m streamlit run app.py
 ```
 
 This process:
