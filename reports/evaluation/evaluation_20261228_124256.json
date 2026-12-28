@@ -1,0 +1,229 @@
+{
+  "created_at_utc": "2026-12-28T12:42:56.619437+00:00",
+  "benchmark": "data\\evaluation\\benchmark.json",
+  "question_count": 10,
+  "summary": {
+    "retrieval": {
+      "hit_rate_at_k": 1.0,
+      "precision_at_k": 0.24000000000000005,
+      "mrr": 0.95
+    },
+    "quality": {
+      "evaluated_questions": 9,
+      "faithfulness_average": 5.0,
+      "correctness_average": 5.0
+    }
+  },
+  "results": [
+    {
+      "id": "Q01",
+      "category": "machine_learning",
+      "question": "What is machine learning and how does it work?",
+      "retrieved_sources": [
+        "01_introduction_to_machine_learning.md",
+        "04_supervised_learning_fundamentals.md",
+        "02_types_of_machine_learning.md",
+        "03_machine_learning_workflow.md",
+        "06_logistic_regression.md"
+      ],
+      "hit_rate_at_5": 1.0,
+      "precision_at_5": 0.4,
+      "reciprocal_rank": 1.0,
+      "generation_status": "success",
+      "faithfulness_score": 5.0,
+      "correctness_score": 5.0,
+      "faithfulness_reason": "All claims in the generated answer are directly supported by the retrieved context.",
+      "correctness_reason": "The generated answer fully and accurately addresses what machine learning is and how it works, capturing all key elements from the reference answer and expanding on them accurately using the context.",
+      "error": null
+    },
+    {
+      "id": "Q02",
+      "category": "machine_learning_types",
+      "question": "What are the main types of machine learning?",
+      "retrieved_sources": [
+        "01_introduction_to_machine_learning.md",
+        "02_types_of_machine_learning.md",
+        "04_supervised_learning_fundamentals.md",
+        "13_support_vector_machines.md",
+        "15_deep_learning_fundamentals.md"
+      ],
+      "hit_rate_at_5": 1.0,
+      "precision_at_5": 0.2,
+      "reciprocal_rank": 0.5,
+      "generation_status": "success",
+      "faithfulness_score": 5.0,
+      "correctness_score": 5.0,
+      "faithfulness_reason": "All claims in the generated answer are directly supported by the retrieved context.",
+      "correctness_reason": "The generated answer fully and accurately addresses the question, capturing all the main types of machine learning mentioned in the reference answer and adding helpful details from the context.",
+      "error": null
+    },
+    {
+      "id": "Q03",
+      "category": "supervised_learning",
+      "question": "Explain supervised learning and its two major problem types.",
+      "retrieved_sources": [
+        "04_supervised_learning_fundamentals.md",
+        "02_types_of_machine_learning.md",
+        "01_introduction_to_machine_learning.md",
+        "13_support_vector_machines.md",
+        "06_logistic_regression.md"
+      ],
+      "hit_rate_at_5": 1.0,
+      "precision_at_5": 0.2,
+      "reciprocal_rank": 1.0,
+      "generation_status": "success",
+      "faithfulness_score": 5.0,
+      "correctness_score": 5.0,
+      "faithfulness_reason": "All claims in the generated answer are fully supported by the retrieved context.",
+      "correctness_reason": "The generated answer completely and accurately explains supervised learning and its two major problem types, matching the reference answer and incorporating helpful examples from the context.",
+      "error": null
+    },
+    {
+      "id": "Q04",
+      "category": "regression",
+      "question": "What is linear regression and what does it predict?",
+      "retrieved_sources": [
+        "05_linear_regression.md",
+        "04_supervised_learning_fundamentals.md",
+        "06_logistic_regression.md",
+        "14_artificial_neural_networks.md",
+        "01_introduction_to_machine_learning.md"
+      ],
+      "hit_rate_at_5": 1.0,
+      "precision_at_5": 0.2,
+      "reciprocal_rank": 1.0,
+      "generation_status": "success",
+      "faithfulness_score": 5.0,
+      "correctness_score": 5.0,
+      "faithfulness_reason": "All claims in the generated answer are directly supported by the retrieved context.",
+      "correctness_reason": "The answer accurately explains what linear regression is and what it predicts, fully matching the reference answer using the context.",
+      "error": null
+    },
+    {
+      "id": "Q05",
+      "category": "classification",
+      "question": "What is logistic regression used for?",
+      "retrieved_sources": [
+        "06_logistic_regression.md",
+        "05_linear_regression.md",
+        "04_supervised_learning_fundamentals.md",
+        "01_introduction_to_machine_learning.md",
+        "19_cross_validation.md"
+      ],
+      "hit_rate_at_5": 1.0,
+      "precision_at_5": 0.2,
+      "reciprocal_rank": 1.0,
+      "generation_status": "success",
+      "faithfulness_score": 5.0,
+      "correctness_score": 5.0,
+      "faithfulness_reason": "All claims made in the generated answer are fully supported by the retrieved context from 06_logistic_regression.md.",
+      "correctness_reason": "The generated answer accurately and comprehensively answers the question, capturing all the key information from the reference answer and adding relevant supporting details from the context.",
+      "error": null
+    },
+    {
+      "id": "Q06",
+      "category": "classification",
+      "question": "What are common classification algorithms and how are classification models evaluated?",
+      "retrieved_sources": [
+        "07_classification_algorithms.md",
+        "01_introduction_to_machine_learning.md",
+        "17_model_evaluation_metrics.md",
+        "04_supervised_learning_fundamentals.md",
+        "19_cross_validation.md"
+      ],
+      "hit_rate_at_5": 1.0,
+      "precision_at_5": 0.2,
+      "reciprocal_rank": 1.0,
+      "generation_status": "success",
+      "faithfulness_score": 5.0,
+      "correctness_score": 5.0,
+      "faithfulness_reason": "All claims in the generated answer are fully supported by the retrieved context.",
+      "correctness_reason": "The answer completely and accurately addresses both parts of the question using the information present in the context.",
+      "error": null
+    },
+    {
+      "id": "Q07",
+      "category": "deep_learning",
+      "question": "What is deep learning and how are neural networks involved?",
+      "retrieved_sources": [
+        "15_deep_learning_fundamentals.md",
+        "14_artificial_neural_networks.md",
+        "16_convolutional_neural_networks.md",
+        "01_introduction_to_machine_learning.md",
+        "04_supervised_learning_fundamentals.md"
+      ],
+      "hit_rate_at_5": 1.0,
+      "precision_at_5": 0.2,
+      "reciprocal_rank": 1.0,
+      "generation_status": "success",
+      "faithfulness_score": null,
+      "correctness_score": null,
+      "faithfulness_reason": null,
+      "correctness_reason": null,
+      "error": "Unexpected error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+    },
+    {
+      "id": "Q08",
+      "category": "model_evaluation",
+      "question": "Define precision, recall, and F1-score.",
+      "retrieved_sources": [
+        "07_classification_algorithms.md",
+        "17_model_evaluation_metrics.md",
+        "18_overfitting_and_underfitting.md",
+        "19_cross_validation.md",
+        "03_machine_learning_workflow.md"
+      ],
+      "hit_rate_at_5": 1.0,
+      "precision_at_5": 0.4,
+      "reciprocal_rank": 1.0,
+      "generation_status": "success",
+      "faithfulness_score": 5.0,
+      "correctness_score": 5.0,
+      "faithfulness_reason": "All claims in the generated answer are directly supported by the retrieved context.",
+      "correctness_reason": "The generated answer accurately defines precision, recall, and F1-score matching the reference answer and question fully.",
+      "error": null
+    },
+    {
+      "id": "Q09",
+      "category": "model_evaluation",
+      "question": "What is the difference between overfitting and underfitting?",
+      "retrieved_sources": [
+        "18_overfitting_and_underfitting.md",
+        "19_cross_validation.md",
+        "17_model_evaluation_metrics.md",
+        "16_convolutional_neural_networks.md",
+        "03_machine_learning_workflow.md"
+      ],
+      "hit_rate_at_5": 1.0,
+      "precision_at_5": 0.2,
+      "reciprocal_rank": 1.0,
+      "generation_status": "success",
+      "faithfulness_score": 5.0,
+      "correctness_score": 5.0,
+      "faithfulness_reason": "All claims in the generated answer are directly supported by the retrieved context.",
+      "correctness_reason": "The answer accurately addresses the question and captures the key concepts mentioned in the reference answer, supported by the context.",
+      "error": null
+    },
+    {
+      "id": "Q10",
+      "category": "model_evaluation",
+      "question": "What is cross-validation and why is it used?",
+      "retrieved_sources": [
+        "19_cross_validation.md",
+        "07_classification_algorithms.md",
+        "18_overfitting_and_underfitting.md",
+        "03_machine_learning_workflow.md",
+        "04_supervised_learning_fundamentals.md"
+      ],
+      "hit_rate_at_5": 1.0,
+      "precision_at_5": 0.2,
+      "reciprocal_rank": 1.0,
+      "generation_status": "success",
+      "faithfulness_score": 5.0,
+      "correctness_score": 5.0,
+      "faithfulness_reason": "All claims in the generated answer are directly supported by the retrieved context.",
+      "correctness_reason": "The answer accurately defines cross-validation, explains why it is used by incorporating its advantages and role in model evaluation, and fully captures the key points from the reference answer while adding relevant context.",
+      "error": null
+    }
+  ]
+}

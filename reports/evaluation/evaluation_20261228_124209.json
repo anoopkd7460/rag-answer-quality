@@ -1,0 +1,229 @@
+{
+  "created_at_utc": "2026-12-28T12:42:09.859038+00:00",
+  "benchmark": "data\\evaluation\\benchmark.json",
+  "question_count": 10,
+  "summary": {
+    "retrieval": {
+      "hit_rate_at_k": 1.0,
+      "precision_at_k": 0.24000000000000005,
+      "mrr": 0.95
+    },
+    "quality": {
+      "evaluated_questions": 0,
+      "faithfulness_average": 0.0,
+      "correctness_average": 0.0
+    }
+  },
+  "results": [
+    {
+      "id": "Q01",
+      "category": "machine_learning",
+      "question": "What is machine learning and how does it work?",
+      "retrieved_sources": [
+        "01_introduction_to_machine_learning.md",
+        "04_supervised_learning_fundamentals.md",
+        "02_types_of_machine_learning.md",
+        "03_machine_learning_workflow.md",
+        "06_logistic_regression.md"
+      ],
+      "hit_rate_at_5": 1.0,
+      "precision_at_5": 0.4,
+      "reciprocal_rank": 1.0,
+      "generation_status": "skipped",
+      "faithfulness_score": null,
+      "correctness_score": null,
+      "faithfulness_reason": null,
+      "correctness_reason": null,
+      "error": null
+    },
+    {
+      "id": "Q02",
+      "category": "machine_learning_types",
+      "question": "What are the main types of machine learning?",
+      "retrieved_sources": [
+        "01_introduction_to_machine_learning.md",
+        "02_types_of_machine_learning.md",
+        "04_supervised_learning_fundamentals.md",
+        "13_support_vector_machines.md",
+        "15_deep_learning_fundamentals.md"
+      ],
+      "hit_rate_at_5": 1.0,
+      "precision_at_5": 0.2,
+      "reciprocal_rank": 0.5,
+      "generation_status": "skipped",
+      "faithfulness_score": null,
+      "correctness_score": null,
+      "faithfulness_reason": null,
+      "correctness_reason": null,
+      "error": null
+    },
+    {
+      "id": "Q03",
+      "category": "supervised_learning",
+      "question": "Explain supervised learning and its two major problem types.",
+      "retrieved_sources": [
+        "04_supervised_learning_fundamentals.md",
+        "02_types_of_machine_learning.md",
+        "01_introduction_to_machine_learning.md",
+        "13_support_vector_machines.md",
+        "06_logistic_regression.md"
+      ],
+      "hit_rate_at_5": 1.0,
+      "precision_at_5": 0.2,
+      "reciprocal_rank": 1.0,
+      "generation_status": "skipped",
+      "faithfulness_score": null,
+      "correctness_score": null,
+      "faithfulness_reason": null,
+      "correctness_reason": null,
+      "error": null
+    },
+    {
+      "id": "Q04",
+      "category": "regression",
+      "question": "What is linear regression and what does it predict?",
+      "retrieved_sources": [
+        "05_linear_regression.md",
+        "04_supervised_learning_fundamentals.md",
+        "06_logistic_regression.md",
+        "14_artificial_neural_networks.md",
+        "01_introduction_to_machine_learning.md"
+      ],
+      "hit_rate_at_5": 1.0,
+      "precision_at_5": 0.2,
+      "reciprocal_rank": 1.0,
+      "generation_status": "skipped",
+      "faithfulness_score": null,
+      "correctness_score": null,
+      "faithfulness_reason": null,
+      "correctness_reason": null,
+      "error": null
+    },
+    {
+      "id": "Q05",
+      "category": "classification",
+      "question": "What is logistic regression used for?",
+      "retrieved_sources": [
+        "06_logistic_regression.md",
+        "05_linear_regression.md",
+        "04_supervised_learning_fundamentals.md",
+        "01_introduction_to_machine_learning.md",
+        "19_cross_validation.md"
+      ],
+      "hit_rate_at_5": 1.0,
+      "precision_at_5": 0.2,
+      "reciprocal_rank": 1.0,
+      "generation_status": "skipped",
+      "faithfulness_score": null,
+      "correctness_score": null,
+      "faithfulness_reason": null,
+      "correctness_reason": null,
+      "error": null
+    },
+    {
+      "id": "Q06",
+      "category": "classification",
+      "question": "What are common classification algorithms and how are classification models evaluated?",
+      "retrieved_sources": [
+        "07_classification_algorithms.md",
+        "01_introduction_to_machine_learning.md",
+        "17_model_evaluation_metrics.md",
+        "04_supervised_learning_fundamentals.md",
+        "19_cross_validation.md"
+      ],
+      "hit_rate_at_5": 1.0,
+      "precision_at_5": 0.2,
+      "reciprocal_rank": 1.0,
+      "generation_status": "skipped",
+      "faithfulness_score": null,
+      "correctness_score": null,
+      "faithfulness_reason": null,
+      "correctness_reason": null,
+      "error": null
+    },
+    {
+      "id": "Q07",
+      "category": "deep_learning",
+      "question": "What is deep learning and how are neural networks involved?",
+      "retrieved_sources": [
+        "15_deep_learning_fundamentals.md",
+        "14_artificial_neural_networks.md",
+        "16_convolutional_neural_networks.md",
+        "01_introduction_to_machine_learning.md",
+        "04_supervised_learning_fundamentals.md"
+      ],
+      "hit_rate_at_5": 1.0,
+      "precision_at_5": 0.2,
+      "reciprocal_rank": 1.0,
+      "generation_status": "skipped",
+      "faithfulness_score": null,
+      "correctness_score": null,
+      "faithfulness_reason": null,
+      "correctness_reason": null,
+      "error": null
+    },
+    {
+      "id": "Q08",
+      "category": "model_evaluation",
+      "question": "Define precision, recall, and F1-score.",
+      "retrieved_sources": [
+        "07_classification_algorithms.md",
+        "17_model_evaluation_metrics.md",
+        "18_overfitting_and_underfitting.md",
+        "19_cross_validation.md",
+        "03_machine_learning_workflow.md"
+      ],
+      "hit_rate_at_5": 1.0,
+      "precision_at_5": 0.4,
+      "reciprocal_rank": 1.0,
+      "generation_status": "skipped",
+      "faithfulness_score": null,
+      "correctness_score": null,
+      "faithfulness_reason": null,
+      "correctness_reason": null,
+      "error": null
+    },
+    {
+      "id": "Q09",
+      "category": "model_evaluation",
+      "question": "What is the difference between overfitting and underfitting?",
+      "retrieved_sources": [
+        "18_overfitting_and_underfitting.md",
+        "19_cross_validation.md",
+        "17_model_evaluation_metrics.md",
+        "16_convolutional_neural_networks.md",
+        "03_machine_learning_workflow.md"
+      ],
+      "hit_rate_at_5": 1.0,
+      "precision_at_5": 0.2,
+      "reciprocal_rank": 1.0,
+      "generation_status": "skipped",
+      "faithfulness_score": null,
+      "correctness_score": null,
+      "faithfulness_reason": null,
+      "correctness_reason": null,
+      "error": null
+    },
+    {
+      "id": "Q10",
+      "category": "model_evaluation",
+      "question": "What is cross-validation and why is it used?",
+      "retrieved_sources": [
+        "19_cross_validation.md",
+        "07_classification_algorithms.md",
+        "18_overfitting_and_underfitting.md",
+        "03_machine_learning_workflow.md",
+        "04_supervised_learning_fundamentals.md"
+      ],
+      "hit_rate_at_5": 1.0,
+      "precision_at_5": 0.2,
+      "reciprocal_rank": 1.0,
+      "generation_status": "skipped",
+      "faithfulness_score": null,
+      "correctness_score": null,
+      "faithfulness_reason": null,
+      "correctness_reason": null,
+      "error": null
+    }
+  ]
+}

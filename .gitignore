@@ -1,0 +1,27 @@
+﻿# Environment
+.env
+.env.*
+!.env.example
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# IDE
+.vscode/
+
+# Generated vector database
+chroma_db/
+
+# Generated processing data
+data/processed/
+
+# Logs
+*.log
+
+# Operating system
+.DS_Store
+Thumbs.db

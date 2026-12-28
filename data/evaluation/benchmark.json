@@ -1,0 +1,94 @@
+﻿[
+  {
+    "id": "Q01",
+    "category": "machine_learning",
+    "question": "What is machine learning and how does it work?",
+    "reference_answer": "Machine learning is a branch of artificial intelligence in which systems learn patterns from data to make predictions or decisions. A typical workflow includes defining the problem, collecting and preparing data, engineering features, training a model, evaluating it, and deploying it.",
+    "relevant_sources": [
+      "01_introduction_to_machine_learning.md",
+      "03_machine_learning_workflow.md"
+    ]
+  },
+  {
+    "id": "Q02",
+    "category": "machine_learning_types",
+    "question": "What are the main types of machine learning?",
+    "reference_answer": "The main types include supervised learning, unsupervised learning, semi-supervised learning, and reinforcement learning. They differ in how training data, labels, and feedback are used.",
+    "relevant_sources": [
+      "02_types_of_machine_learning.md"
+    ]
+  },
+  {
+    "id": "Q03",
+    "category": "supervised_learning",
+    "question": "Explain supervised learning and its two major problem types.",
+    "reference_answer": "Supervised learning trains a model using labelled examples. Its two major problem types are classification, which predicts categories, and regression, which predicts continuous values.",
+    "relevant_sources": [
+      "04_supervised_learning_fundamentals.md"
+    ]
+  },
+  {
+    "id": "Q04",
+    "category": "regression",
+    "question": "What is linear regression and what does it predict?",
+    "reference_answer": "Linear regression is a supervised learning algorithm that models the relationship between input features and a continuous target using a linear equation.",
+    "relevant_sources": [
+      "05_linear_regression.md"
+    ]
+  },
+  {
+    "id": "Q05",
+    "category": "classification",
+    "question": "What is logistic regression used for?",
+    "reference_answer": "Logistic regression is a supervised learning algorithm commonly used for classification. It estimates the probability that an observation belongs to a class.",
+    "relevant_sources": [
+      "06_logistic_regression.md"
+    ]
+  },
+  {
+    "id": "Q06",
+    "category": "classification",
+    "question": "What are common classification algorithms and how are classification models evaluated?",
+    "reference_answer": "Classification algorithms assign observations to categories. Common evaluation measures include accuracy, precision, recall, and F1-score.",
+    "relevant_sources": [
+      "07_classification_algorithms.md"
+    ]
+  },
+  {
+    "id": "Q07",
+    "category": "deep_learning",
+    "question": "What is deep learning and how are neural networks involved?",
+    "reference_answer": "Deep learning is a branch of machine learning that uses neural networks with multiple layers to learn representations and patterns from data.",
+    "relevant_sources": [
+      "15_deep_learning_fundamentals.md"
+    ]
+  },
+  {
+    "id": "Q08",
+    "category": "model_evaluation",
+    "question": "Define precision, recall, and F1-score.",
+    "reference_answer": "Precision is the proportion of predicted positive cases that are actually positive. Recall is the proportion of actual positive cases correctly identified. F1-score is the harmonic mean of precision and recall.",
+    "relevant_sources": [
+      "07_classification_algorithms.md",
+      "17_model_evaluation_metrics.md"
+    ]
+  },
+  {
+    "id": "Q09",
+    "category": "model_evaluation",
+    "question": "What is the difference between overfitting and underfitting?",
+    "reference_answer": "Overfitting occurs when a model learns training data too closely and performs poorly on unseen data. Underfitting occurs when a model fails to learn the underlying patterns and performs poorly even on training data.",
+    "relevant_sources": [
+      "18_overfitting_and_underfitting.md"
+    ]
+  },
+  {
+    "id": "Q10",
+    "category": "model_evaluation",
+    "question": "What is cross-validation and why is it used?",
+    "reference_answer": "Cross-validation evaluates a model across multiple data splits to estimate how well it generalizes to unseen data and to reduce dependence on a single train-test split.",
+    "relevant_sources": [
+      "19_cross_validation.md"
+    ]
+  }
+]

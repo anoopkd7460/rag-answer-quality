@@ -1,0 +1,266 @@
+{
+  "created_at_utc": "2026-12-28T12:45:23.461194+00:00",
+  "benchmark": "data\\evaluation\\benchmark.json",
+  "question_count": 10,
+  "top_k": 5,
+  "summary": {
+    "retrieval": {
+      "evaluated_questions": 10,
+      "hit_rate_at_5": 1.0,
+      "precision_at_5": 0.24000000000000005,
+      "mrr": 0.95
+    },
+    "generation": {
+      "successful": 9,
+      "failed": 1
+    },
+    "quality": {
+      "judged_questions": 8,
+      "judge_failures": 1,
+      "faithfulness_average": 5.0,
+      "correctness_average": 5.0
+    }
+  },
+  "results": [
+    {
+      "id": "Q01",
+      "category": "machine_learning",
+      "question": "What is machine learning and how does it work?",
+      "retrieved_sources": [
+        "01_introduction_to_machine_learning.md",
+        "04_supervised_learning_fundamentals.md",
+        "02_types_of_machine_learning.md",
+        "03_machine_learning_workflow.md",
+        "06_logistic_regression.md"
+      ],
+      "hit_rate": 1.0,
+      "precision": 0.4,
+      "reciprocal_rank": 1.0,
+      "generation_status": "success",
+      "judge_status": "success",
+      "generated_answer": "Based on the provided context, machine learning is a branch of Artificial Intelligence that allows computers to learn patterns from data and make predictions without needing explicit programming for every decision [01_introduction_to_machine_learning.md]. \n\nMachine learning works through datasets, features, labels, training algorithms, model parameters, and predictions [01_introduction_to_machine_learning.md]. A typical workflow involves the following steps:\n* Problem definition [03_machine_learning_workflow.md]\n* Data collection [01_introduction_to_machine_learning.md, 03_machine_learning_workflow.md]\n* Exploratory data analysis (EDA) [03_machine_learning_workflow.md]\n* Preprocessing [01_introduction_to_machine_learning.md, 03_machine_learning_workflow.md]\n* Feature engineering [01_introduction_to_machine_learning.md, 03_machine_learning_workflow.md]\n* Dataset splitting (such as training, validation, and test sets) [03_machine_learning_workflow.md]\n* Model selection [03_machine_learning_workflow.md]\n* Model training [01_introduction_to_machine_learning.md, 03_machine_learning_workflow.md]\n* Evaluation [01_introduction_to_machine_learning.md, 03_machine_learning_workflow.md]\n* Deployment [01_introduction_to_machine_learning.md, 03_machine_learning_workflow.md]\n\nApproaches to machine learning include supervised learning (learning a mapping between input features and known target labels) [02_types_of_machine_learning.md, 04_supervised_learning_fundamentals.md], unsupervised learning (discovering patterns in unlabelled data) [02_types_of_machine_learning.md], semi-supervised learning (combining labelled and unlabelled examples) [02_types_of_machine_learning.md], and reinforcement learning (training an agent through rewards and penalties) [02_types_of_machine_learning.md].",
+      "faithfulness_score": 5.0,
+      "correctness_score": 5.0,
+      "faithfulness_reason": "All claims in the generated answer are fully supported by the retrieved context.",
+      "correctness_reason": "The generated answer completely and accurately answers the question, capturing the definition, how it works, and the workflow in great detail based on the reference and context.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "id": "Q02",
+      "category": "machine_learning_types",
+      "question": "What are the main types of machine learning?",
+      "retrieved_sources": [
+        "01_introduction_to_machine_learning.md",
+        "02_types_of_machine_learning.md",
+        "04_supervised_learning_fundamentals.md",
+        "13_support_vector_machines.md",
+        "15_deep_learning_fundamentals.md"
+      ],
+      "hit_rate": 1.0,
+      "precision": 0.2,
+      "reciprocal_rank": 0.5,
+      "generation_status": "success",
+      "judge_status": "success",
+      "generated_answer": "Based on the provided context, machine learning approaches are commonly divided into four main types [02_types_of_machine_learning.md]:\n\n1. **Supervised learning:** Uses labelled examples to learn a mapping between input features and known target labels [02_types_of_machine_learning.md, 04_supervised_learning_fundamentals.md]. Examples include house price prediction and email classification [02_types_of_machine_learning.md, 04_supervised_learning_fundamentals.md].\n2. **Unsupervised learning:** Discovers patterns in unlabelled data [02_types_of_machine_learning.md]. An example is customer segmentation [02_types_of_machine_learning.md].\n3. **Semi-supervised learning:** Combines both labelled and unlabelled examples [02_types_of_machine_learning.md].\n4. **Reinforcement learning:** Trains an agent through rewards and penalties [02_types_of_machine_learning.md]. Game-playing agents commonly use this approach [02_types_of_machine_learning.md].",
+      "faithfulness_score": 5.0,
+      "correctness_score": 5.0,
+      "faithfulness_reason": "All claims in the generated answer are fully supported by the retrieved context.",
+      "correctness_reason": "The answer accurately addresses the question, captures all important information from the reference answer, and includes relevant details from the context.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "id": "Q03",
+      "category": "supervised_learning",
+      "question": "Explain supervised learning and its two major problem types.",
+      "retrieved_sources": [
+        "04_supervised_learning_fundamentals.md",
+        "02_types_of_machine_learning.md",
+        "01_introduction_to_machine_learning.md",
+        "13_support_vector_machines.md",
+        "06_logistic_regression.md"
+      ],
+      "hit_rate": 1.0,
+      "precision": 0.2,
+      "reciprocal_rank": 1.0,
+      "generation_status": "success",
+      "judge_status": "success",
+      "generated_answer": "Supervised learning is a machine learning approach where a model learns a mapping between input features and known target labels using labelled training data [04_supervised_learning_fundamentals.md]. It allows the model to learn relationships from examples and be evaluated on unseen data [04_supervised_learning_fundamentals.md]. \n\nIts two major problem types are:\n1. **Regression**: Involves predicting continuous target values, such as predicting salary from experience [04_supervised_learning_fundamentals.md] or house prices [02_types_of_machine_learning.md].\n2. **Classification**: Involves predicting categorical target labels, such as predicting whether an email is spam [04_supervised_learning_fundamentals.md, 13_support_vector_machines.md].",
+      "faithfulness_score": 5.0,
+      "correctness_score": 5.0,
+      "faithfulness_reason": "All claims in the generated answer are directly supported by the retrieved context.",
+      "correctness_reason": "The answer fully addresses the question, accurately explains supervised learning, and correctly identifies its two major problem types with helpful examples from the context.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "id": "Q04",
+      "category": "regression",
+      "question": "What is linear regression and what does it predict?",
+      "retrieved_sources": [
+        "05_linear_regression.md",
+        "04_supervised_learning_fundamentals.md",
+        "06_logistic_regression.md",
+        "14_artificial_neural_networks.md",
+        "01_introduction_to_machine_learning.md"
+      ],
+      "hit_rate": 1.0,
+      "precision": 0.2,
+      "reciprocal_rank": 1.0,
+      "generation_status": "success",
+      "judge_status": "success",
+      "generated_answer": "Linear regression is a supervised learning algorithm that models the relationship between a continuous target variable and one or more input features [05_linear_regression.md]. It is used to predict a continuous target variable (for example, a company can estimate sales revenue using advertising expenditure as an input feature) [05_linear_regression.md].",
+      "faithfulness_score": 5.0,
+      "correctness_score": 5.0,
+      "faithfulness_reason": "All claims in the generated answer are directly supported by the retrieved context from 05_linear_regression.md.",
+      "correctness_reason": "The answer accurately defines linear regression and correctly explains what it predicts, matching the reference answer and the source material.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "id": "Q05",
+      "category": "classification",
+      "question": "What is logistic regression used for?",
+      "retrieved_sources": [
+        "06_logistic_regression.md",
+        "05_linear_regression.md",
+        "04_supervised_learning_fundamentals.md",
+        "01_introduction_to_machine_learning.md",
+        "19_cross_validation.md"
+      ],
+      "hit_rate": 1.0,
+      "precision": 0.2,
+      "reciprocal_rank": 1.0,
+      "generation_status": "success",
+      "judge_status": "success",
+      "generated_answer": "Logistic regression is a supervised classification algorithm used to estimate the probability of an observation belonging to a particular class [06_logistic_regression.md]. For example, in a healthcare support application, it can be used to estimate the probability of a patient belonging to a particular risk category [06_logistic_regression.md].",
+      "faithfulness_score": 5.0,
+      "correctness_score": 5.0,
+      "faithfulness_reason": "All claims in the generated answer are directly supported by the retrieved context.",
+      "correctness_reason": "The generated answer accurately addresses the question and captures all key details from the reference answer using information from the context.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "id": "Q06",
+      "category": "classification",
+      "question": "What are common classification algorithms and how are classification models evaluated?",
+      "retrieved_sources": [
+        "07_classification_algorithms.md",
+        "01_introduction_to_machine_learning.md",
+        "17_model_evaluation_metrics.md",
+        "04_supervised_learning_fundamentals.md",
+        "19_cross_validation.md"
+      ],
+      "hit_rate": 1.0,
+      "precision": 0.2,
+      "reciprocal_rank": 1.0,
+      "generation_status": "success",
+      "judge_status": "success",
+      "generated_answer": "Based on the provided context, common classifiers include:\n* Logistic regression [07_classification_algorithms.md]\n* Decision trees [07_classification_algorithms.md]\n* Random forests [07_classification_algorithms.md]\n* Support vector machines [07_classification_algorithms.md]\n* K-nearest neighbours [07_classification_algorithms.md]\n\nClassification models are evaluated using metrics such as:\n* **Accuracy:** Measures overall correctness, though it can be misleading when classes are imbalanced [07_classification_algorithms.md, 17_model_evaluation_metrics.md].\n* **Precision:** Measures the proportion of predicted positive cases that are actually positive [07_classification_algorithms.md].\n* **Recall:** Measures the proportion of actual positive cases correctly identified [07_classification_algorithms.md].\n* **F1-score:** The harmonic mean of precision and recall [07_classification_algorithms.md].\n* **Confusion Matrix:** Contains true positives, true negatives, false positives, and false negatives to help calculate performance metrics [07_classification_algorithms.md].",
+      "faithfulness_score": 5.0,
+      "correctness_score": 5.0,
+      "faithfulness_reason": "All claims in the generated answer are fully supported by the retrieved context.",
+      "correctness_reason": "The answer completely and accurately addresses both parts of the question, providing common classification algorithms and the methods/metrics used to evaluate them.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "id": "Q07",
+      "category": "deep_learning",
+      "question": "What is deep learning and how are neural networks involved?",
+      "retrieved_sources": [
+        "15_deep_learning_fundamentals.md",
+        "14_artificial_neural_networks.md",
+        "16_convolutional_neural_networks.md",
+        "01_introduction_to_machine_learning.md",
+        "04_supervised_learning_fundamentals.md"
+      ],
+      "hit_rate": 1.0,
+      "precision": 0.2,
+      "reciprocal_rank": 1.0,
+      "generation_status": "success",
+      "judge_status": "success",
+      "generated_answer": "Based on the provided context, deep learning is a subset of machine learning that utilizes neural networks with multiple layers to learn increasingly complex representations from data [15_deep_learning_fundamentals.md]. \n\nArtificial Neural Networks (ANNs) are computational models inspired by interconnected neurons that learn patterns through adjustable weights and biases [14_artificial_neural_networks.md]. In terms of how they are involved:\n* **Structure:** Networks typically consist of an input layer, hidden layers, and an output layer [14_artificial_neural_networks.md]. Deep learning specifically employs multiple layers [15_deep_learning_fundamentals.md].\n* **Function:** Neurons within these networks apply weighted sums followed by activation functions [14_artificial_neural_networks.md]. \n* **Training:** Training involves initializing weights and biases, performing forward propagation, calculating a loss value, and updating parameters using backpropagation and gradient-based optimization (such as stochastic gradient descent or Adam) [14_artificial_neural_networks.md].",
+      "faithfulness_score": 5.0,
+      "correctness_score": 5.0,
+      "faithfulness_reason": "All claims in the generated answer are directly supported by the retrieved context.",
+      "correctness_reason": "The answer fully addresses the question, defines deep learning, and thoroughly explains how neural networks are involved using details from the reference text.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "id": "Q08",
+      "category": "model_evaluation",
+      "question": "Define precision, recall, and F1-score.",
+      "retrieved_sources": [
+        "07_classification_algorithms.md",
+        "17_model_evaluation_metrics.md",
+        "18_overfitting_and_underfitting.md",
+        "19_cross_validation.md",
+        "03_machine_learning_workflow.md"
+      ],
+      "hit_rate": 1.0,
+      "precision": 0.4,
+      "reciprocal_rank": 1.0,
+      "generation_status": "success",
+      "judge_status": "success",
+      "generated_answer": "Based on the provided documents, precision, recall, and F1-score are defined as follows:\n\n* **Precision:** Measures the proportion of predicted positive cases that are actually positive [07_classification_algorithms.md].\n* **Recall:** Measures the proportion of actual positive cases correctly identified [07_classification_algorithms.md].\n* **F1-score:** The harmonic mean of precision and recall [07_classification_algorithms.md]. \n\n*(Note: These terms are also mentioned in [17_model_evaluation_metrics.md]).*",
+      "faithfulness_score": 5.0,
+      "correctness_score": 5.0,
+      "faithfulness_reason": "All definitions provided in the generated answer are directly supported by the retrieved context.",
+      "correctness_reason": "The generated answer accurately defines precision, recall, and F1-score, perfectly matching the reference answer and question requirements.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "id": "Q09",
+      "category": "model_evaluation",
+      "question": "What is the difference between overfitting and underfitting?",
+      "retrieved_sources": [
+        "18_overfitting_and_underfitting.md",
+        "19_cross_validation.md",
+        "17_model_evaluation_metrics.md",
+        "16_convolutional_neural_networks.md",
+        "03_machine_learning_workflow.md"
+      ],
+      "hit_rate": 1.0,
+      "precision": 0.2,
+      "reciprocal_rank": 1.0,
+      "generation_status": "success",
+      "judge_status": "error",
+      "generated_answer": "Based on the supplied context, the difference between overfitting and underfitting is:\n\n* **Overfitting** occurs when a model learns the training data too closely, including noise [18_overfitting_and_underfitting.md]. Overfit models typically show low training error and high validation error [18_overfitting_and_underfitting.md]. For example, a very deep decision tree might memorize training examples and perform poorly on new observations [18_overfitting_and_underfitting.md].\n* **Underfitting** occurs when a model fails to capture important patterns in the data [18_overfitting_and_underfitting.md]. Underfit models may perform poorly on both training and validation data [18_overfitting_and_underfitting.md].",
+      "faithfulness_score": null,
+      "correctness_score": null,
+      "faithfulness_reason": null,
+      "correctness_reason": null,
+      "generation_error": null,
+      "judge_error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 36.887351359s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '36s'}]}}"
+    },
+    {
+      "id": "Q10",
+      "category": "model_evaluation",
+      "question": "What is cross-validation and why is it used?",
+      "retrieved_sources": [
+        "19_cross_validation.md",
+        "07_classification_algorithms.md",
+        "18_overfitting_and_underfitting.md",
+        "03_machine_learning_workflow.md",
+        "04_supervised_learning_fundamentals.md"
+      ],
+      "hit_rate": 1.0,
+      "precision": 0.2,
+      "reciprocal_rank": 1.0,
+      "generation_status": "error",
+      "judge_status": "skipped",
+      "generated_answer": null,
+      "faithfulness_score": null,
+      "correctness_score": null,
+      "faithfulness_reason": null,
+      "correctness_reason": null,
+      "generation_error": "GeminiGenerationError: Gemini API rate limit or quota exceeded (429). Please check your API quota and retry later.",
+      "judge_error": null
+    }
+  ]
+}
